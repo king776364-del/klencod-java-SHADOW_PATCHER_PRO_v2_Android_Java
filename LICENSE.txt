@@ -1,0 +1,5 @@
+Copyright (c) 2026 SHADOW PATCHER
+All rights reserved.
+
+This project is provided as source code for personal development and testing.
+You are responsible for complying with applicable laws and third-party app terms.
